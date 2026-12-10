@@ -8,9 +8,6 @@ export default function Index() {
     <ScrollView style={globalstyle.container}>
       <Text style={globalstyle.title}>Abrisham</Text>
       <HomeHeader />
-      <Link href="/meals" style={{ fontSize: 18, color: '#007bff'}}>
-      Go to meals
-      </Link>
     </ScrollView>
   );
 }

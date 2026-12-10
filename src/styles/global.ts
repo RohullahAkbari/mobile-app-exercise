@@ -1,7 +1,7 @@
 import { StyleSheet } from "react-native";
 
 export const colors = {
-  Background: "#1a1a2e",
+  background: "#1a1a2e",
   header: "#242444",
   surface: "#2a2a4a",
   primary: "#4fc3f7",
@@ -13,7 +13,7 @@ export const colors = {
 export const globalstyle = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.Background,
+    backgroundColor: colors.background,
     paddingTop: 60,
     paddingHorizontal: 20,
   },
